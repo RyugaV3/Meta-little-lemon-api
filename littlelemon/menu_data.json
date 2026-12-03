@@ -1,0 +1,20 @@
+[
+{
+    "model": "LittleLemonAPI.category",
+    "pk": 1,
+    "fields": {
+        "slug": "main-course",
+        "name": "Main Course"
+    }
+},
+{
+    "model": "LittleLemonAPI.menuitem",
+    "pk": 1,
+    "fields": {
+        "title": "Pizza",
+        "price": "12.50",
+        "category": 1,
+        "featured": true
+    }
+}
+]
